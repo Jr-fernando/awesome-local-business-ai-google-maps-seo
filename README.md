@@ -18,7 +18,7 @@ A curated, zero-signup collection of **free browser-based B2B ROI calculators, 2
 - [After-Hours Google Maps Lost-Revenue Simulator & Pitch Builder](https://jr-fernando.github.io/simulador-perda-orcamentos-noturnos-google-maps-ia-2027/)
 - [AI Automation Agency (AAA) Setup + Monthly Retainer Proposal Builder (PT-BR)](https://jr-fernando.github.io/calculadora-agencia-automacao-ia-negocios-locais-pix-2027/)
 - [AI Automation Agency (AAA) Cold Outreach & Pricing Calculator (EN)](https://jr-fernando.github.io/ai-automation-agency-local-business-cold-call-email-script/)
-- [Personalized Google Maps Business Diagnostic Hub (708+ Audited Businesses Across 27 Cities)](https://jr-fernando.github.io/viral-ai-tiktok-hub/diagnostico-gratuito-empresas-google-maps-brasil-2027.html)
+- [Personalized Google Maps Business Diagnostic Hub (979+ Audited Businesses Across 27 Cities)](https://jr-fernando.github.io/viral-ai-tiktok-hub/diagnostico-gratuito-empresas-google-maps-brasil-2027.html)
 - [Self-Serve Google Maps Profile Optimizer (`?empresa=` Dynamic Audit)](https://jr-fernando.github.io/otimizar-google-maps-meu-negocio-ia-gratis/)
 - [Google Maps 5-Star Review Request & Local SEO Reply Builder (PT-BR)](https://jr-fernando.github.io/gerador-resposta-avaliacoes-google-maps-5-estrelas-ia-gratis/)
 - [Google Maps 5-Star Review & Local SEO Generator (Español)](https://jr-fernando.github.io/como-conseguir-resenas-5-estrellas-google-maps-negocios-ia/)
