@@ -45,3 +45,6 @@ A curated, zero-signup collection of **free browser-based B2B ROI calculators, 2
 - [AI Automation Agency (AAA) Monthly Retainer Playbook (PDF)](https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/manual-agencia-automacao-ia-aaa-contratos-recorrentes-maps-2027.pdf)
 - [Accounting Firms & B2B Google Maps 24/7 AI Playbook (PDF)](https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/manual-contabilidades-abertura-cnpj-google-maps-secretaria-ia-2027.pdf)
 - [High-Ticket Solar Energy & Home Remodeling AI Triage Playbook (PDF)](https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/manual-energia-solar-marcenarias-arquitetura-reformas-ia-2027.pdf)
+
+- 📊 **Comparativo Oficial 21 Bots IA (PIX, USD, EUR & MXN):** https://jr-fernando.github.io/comparativo-21-bots-ia-telegram-pix-dolar-euro-2027/
+- 📉 **Simulador Financeiro Receita Perdida Google Maps B2B (1005+ Empresas):** https://jr-fernando.github.io/calculadora-receita-perdida-google-maps-ia-24h-2027/
