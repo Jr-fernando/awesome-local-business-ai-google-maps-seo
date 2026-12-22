@@ -48,3 +48,5 @@ A curated, zero-signup collection of **free browser-based B2B ROI calculators, 2
 
 - 📊 **Comparativo Oficial 21 Bots IA (PIX, USD, EUR & MXN):** https://jr-fernando.github.io/comparativo-21-bots-ia-telegram-pix-dolar-euro-2027/
 - 📉 **Simulador Financeiro Receita Perdida Google Maps B2B (1005+ Empresas):** https://jr-fernando.github.io/calculadora-receita-perdida-google-maps-ia-24h-2027/
+
+- 🤖 **Free `/llms.txt` Generator for ChatGPT & Perplexity GEO SEO:** https://jr-fernando.github.io/free-llms-txt-generator-chatgpt-perplexity-ai-seo-2027/
