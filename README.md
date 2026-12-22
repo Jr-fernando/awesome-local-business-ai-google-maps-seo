@@ -50,3 +50,5 @@ A curated, zero-signup collection of **free browser-based B2B ROI calculators, 2
 - 📉 **Simulador Financeiro Receita Perdida Google Maps B2B (1005+ Empresas):** https://jr-fernando.github.io/calculadora-receita-perdida-google-maps-ia-24h-2027/
 
 - 🤖 **Free `/llms.txt` Generator for ChatGPT & Perplexity GEO SEO:** https://jr-fernando.github.io/free-llms-txt-generator-chatgpt-perplexity-ai-seo-2027/
+
+- 💬 **Simulador Ao Vivo da Secretária IA 24h (Teste em 3s):** https://jr-fernando.github.io/simulador-ao-vivo-secretaria-ia-24h-google-maps-2027/
